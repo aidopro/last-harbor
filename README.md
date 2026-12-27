@@ -1,8 +1,18 @@
 # 마지막 항구 · 시즌 1 〈열일곱 번째 목소리〉
 
-**[휴대폰과 PC에서 플레이](https://aidopro.github.io/last-harbor/?v=3.8)**　 [Android ARM64 설치 파일과 확인 정보](https://github.com/aidopro/last-harbor/releases/tag/v3.8)　 [Windows 협동 플레이용 ZIP](https://github.com/aidopro/last-harbor/releases/download/v3.8/LastHarbor-Yeosu-v3.8-Windows.zip)
+**[휴대폰과 PC에서 플레이](https://aidopro.github.io/last-harbor/?v=4.0)**　 [Android ARM64 설치 파일과 확인 정보](https://github.com/aidopro/last-harbor/releases/tag/v4.0)　 [Windows 협동 플레이용 ZIP](https://github.com/aidopro/last-harbor/releases/download/v4.0/LastHarbor-Yeosu-v4.0-Windows.zip)
 
 여수항 봉쇄 첫날, 무전기에서 두 시간 전에 끊긴 열차의 마지막 방송이 반복된다. 누나 윤서의 이름은 열여섯 명의 명부 어디에도 없다. 교동시장을 뒤져 열일곱 번째 목소리가 누구인지 알아내고, 순천을 거쳐 광양항의 마지막 배에 올라라.
+
+## v4.0 플레이 화면
+
+| 여수항의 밤 | 교동시장 |
+|---|---|
+| ![여수항의 가로등](screens/iso-port-night.png) | ![교동시장 어물전](screens/iso-area0.png) |
+| **약국 진료실** | **멈춰 선 대피 열차** |
+| ![진료대와 약품장](screens/iso-room1.png) | ![대피 열차](screens/iso-area6.png) |
+| **광양항 하역장** | **공습 경보** |
+| ![광양항](screens/iso-city13.png) | ![공습 대피](screens/iso-warning.png) |
 
 ## 처음 시작한다면
 
@@ -19,7 +29,15 @@
 
 인터넷 연결이 필요합니다. 방장이 임무와 입장, 운전, 저장을 담당합니다. 참가자는 이동과 수색, 장비 교체, 공격, 밀치기와 회복을 할 수 있습니다. 가방과 탄창은 함께 씁니다. 참가자가 쓰러지면 방장이 2.6m 안으로 다가가세요. 43m보다 멀어지면 방장 위치로 합류합니다. 방장이 게임을 닫으면 방이 사라집니다. 양쪽 모두 화면을 켜 두세요. 위치와 행동 등 게임 상태를 Cloudflare 중계 서비스로 전송하며 게임 진행은 방장 기기에 저장합니다.
 
-## v3.8에서 달라진 점
+## v4.0에서 달라진 점
+
+- **골목과 주택**　사선 시점에서 건물과 골목을 넓게 봅니다. 카메라 앞을 가리는 외벽과 지붕은 낮아집니다. 줌 아이콘을 눌러 근접, 광각, 기본 시점을 바꿀 수 있습니다.
+- **장소별 수색**　여수의 차양 아래 어물전, 순천의 갈대와 기와집, 광양의 배관과 철제 공장을 구분했습니다. 실내에는 업종별로 다른 가구와 수색 장소가 있습니다. 주택 침실, 약국 진료대, 정비소 공구함을 확인하세요.
+- **도시 공습**　사이렌이 울리면 10초 안에 붉은 원 밖이나 실내로 피하세요. 공습은 감염자와 플레이어에게 피해를 주며 임무 위치는 유지됩니다. 자동 공습은 첫 두 목표 이후부터 발생합니다. 공구 아이콘에서 자동 공습을 끄거나 켤 수 있습니다. 야외에서는 바라보는 방향으로 폭격 지원을 요청할 수 있고 임무 근처에서는 안전한 지점을 찾습니다. 재사용까지 115초가 걸립니다. 2인 플레이는 방장이 요청합니다. PC는 F6으로 자동 공습을 전환하고 F7로 지원을 요청합니다.
+- **인물과 조명**　걷기와 달리기에 [The Ohio State University ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/mocap-system-and-data)의 Male 2 B3 Walk와 C3 Run을 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)에 따라 편집해 적용했습니다. 보행 주기를 추출하고 관절 회전으로 변환해 자체 자세와 합성했습니다. 감염자의 절뚝임과 공격은 게임에서 별도로 구현했습니다.
+- **휴대폰**　가까운 건물부터 불러오고 거리별 인물 모델, 조명 수 제한과 자동 해상도 조정을 사용합니다. 끊김이 느껴지면 일시 정지 후 그래픽 설정에서 부하를 줄여 보세요. 친구와 접속할 때는 두 기기 모두 v4.0으로 업데이트하세요.
+
+## 이전 업데이트 · v3.8
 
 - **2.9 · 3.0**　집과 상점의 가구를 살펴보세요. 냉장고에는 음식, 옷장에는 붕대와 천, 금고에는 총과 탄약이 들어 있습니다. 공구 아이콘으로 차량을 도로에 부르고 트렁크를 수색한 뒤 탑승하세요. 주유와 수리에 연료통과 부품이 필요합니다.
 - **3.1 · 3.2**　피부와 옷·상가 재질, 총기 자세, 골목 시야를 조정하고 여수항 표지와 순천역 출입구, 광양항 크레인을 추가했습니다. 목표는 지점에 고정됩니다. 빨간 표식은 제압할 적입니다.
@@ -42,7 +60,7 @@
 
 - 여수 이순신광장로 · 순천 팔마로 · 광양 중마중앙로 각 약 466m
 - 게임 속 광역 지도와 거리 추격전 도로 선형은 실제 지리 데이터에 기반합니다. 건물 높이, 일부 건물 배치, 상호와 장애물은 연출입니다. 구버전의 축소 지도는 기존 기록을 이어할 때 사용할 수 있습니다.
-- 무전과 주민 대화는 자막만 표시합니다. 플레이 중 효과음은 일시 정지에서 켜고 끌 수 있습니다. 설치된 구버전 APK는 위 링크의 새 APK로 업데이트하세요. 웹은 상단의 v3.8 링크를 열고 시작 화면의 버전을 확인하세요.
+- 무전과 주민 대화는 자막만 표시합니다. 플레이 중 효과음은 일시 정지에서 켜고 끌 수 있습니다. 설치된 구버전 APK는 위 링크의 새 APK로 업데이트하세요. 웹은 상단의 v4.0 링크를 열고 시작 화면의 버전을 확인하세요.
 
 ## 생존 수첩
 
@@ -57,6 +75,6 @@
 
 게임 속 인물과 사건은 창작물입니다. 대사와 무전은 자막으로 진행됩니다. 감염자, 부상과 전투 묘사가 있습니다. 공개 저장소에는 웹 실행본과 안내 및 라이선스를 담았습니다.
 
-지도 데이터 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) · [Geofabrik 대한민국 자료](https://download.geofabrik.de/asia/south-korea.html) · [가공 데이터와 생성 코드 다운로드](https://github.com/aidopro/last-harbor/releases/download/v3.8/southcoast-ODbL.zip)
+지도 데이터 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) · [Geofabrik 대한민국 자료](https://download.geofabrik.de/asia/south-korea.html) · [가공 데이터와 생성 코드 다운로드](https://github.com/aidopro/last-harbor/releases/download/v4.0/southcoast-ODbL.zip)
 
 [Godot 엔진과 라이브러리 고지](Godot-LICENSES.txt) · [Noto Sans KR 라이선스](Noto-OFL.txt). 얼굴 형상 일부에 MakeHuman CC0 베이스 메시를 활용했습니다.

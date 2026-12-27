@@ -2336,3 +2336,8 @@ appreciated but is not required.
 misrepresented as being the original software.
 3. This notice may not be removed or altered from any source distribution.
 
+
+Open Motion Project by ACCAD / The Ohio State University, CC BY 3.0 Unported
+https://accad.osu.edu/research/motion-lab/mocap-system-and-data
+https://creativecommons.org/licenses/by/3.0/
+Male 2, B3 Walk and C3 Run. Cycles selected, resampled, converted to joint angles and blended with original poses for Last Harbor by the game authors.
