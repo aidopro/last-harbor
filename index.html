@@ -115,7 +115,7 @@ body {overscroll-behavior:none;-webkit-touch-callout:none;user-select:none;-webk
 <script>
 if(window.devicePixelRatio>1.5){try{Object.defineProperty(window,'devicePixelRatio',{value:1.5})}catch(e){}}
 if(location.protocol==='https:' && 'serviceWorker' in navigator)
- window.addEventListener('load',()=>navigator.serviceWorker.register('./worker.js').catch(()=>{}),{once:true});
+ window.addEventListener('load',()=>navigator.serviceWorker.register('./worker.js',{updateViaCache:'none'}).catch(()=>{}),{once:true});
 </script></head>
 	<body>
 		<aside id="rotate"><img src="port192.png" width="92" height="92" style="border-radius:24%" alt="">
@@ -136,7 +136,7 @@ if(location.protocol==='https:' && 'serviceWorker' in navigator)
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":8855804,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":17506664,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 

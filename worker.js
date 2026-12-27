@@ -1,4 +1,4 @@
-const prefix='harbor17:'+self.registration.scope, cacheName=prefix+'2053d0808659', assets=["Godot-LICENSES.txt", "Noto-OFL.txt", "index.audio.position.worklet.js", "index.audio.worklet.js", "index.html", "index.js", "index.pck", "index.png", "index.wasm", "manifest.webmanifest", "port180.png", "port192.png", "port512.png"];
+const prefix='harbor17:'+self.registration.scope, cacheName=prefix+'8f07e091263b', assets=["Godot-LICENSES.txt", "Noto-OFL.txt", "index.audio.position.worklet.js", "index.audio.worklet.js", "index.html", "index.js", "index.pck", "index.png", "index.wasm", "manifest.webmanifest", "port180.png", "port192.png", "port512.png"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll(assets))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(prefix)&&k!==cacheName).map(k=>caches.delete(k))))));
 self.addEventListener('fetch',e=>{
